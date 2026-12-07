@@ -9,6 +9,8 @@ Plain HTML, CSS, and a little vanilla JavaScript. There's no build step, no fram
 ```
 solace-website/
 ├── CNAME               Custom domain for GitHub Pages (solacehomes.app)
+├── robots.txt          Allows all crawlers and points them to the sitemap
+├── sitemap.xml         Lists every page for search engines
 ├── index.html          Home: mission hero, the problem, who we serve, how it works, impact goals, get involved
 ├── about.html          Mission, the matching problem, principles, why Dallas–Fort Worth, roadmap, founder, status note
 ├── programs.html       "Our Model": Match/House/Belong, veterans homes, one-home-one-population table,
